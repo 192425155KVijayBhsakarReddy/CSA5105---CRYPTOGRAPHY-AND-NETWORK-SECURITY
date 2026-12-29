@@ -12,8 +12,8 @@
 | Lab | 04 | Polyalphabetic Substitution Cipher (Vigenère) | [polyalphabetic_cipher.c](LAB/04_Polyalphabetic_Substitution_Cipher/polyalphabetic_cipher.c) | [Screenshot](LAB/04_Polyalphabetic_Substitution_Cipher/polyalphabetic_cipher_screenshot.png) |
 | Lab | 05 | Affine Caesar Cipher | [affine_cipher.c](LAB/05_Affine_Caesar_Cipher/affine_cipher.c) | [Screenshot](LAB/05_Affine_Caesar_Cipher/affine_cipher_screenshot.png) |
 | Lab | 06 | Break Affine Cipher | [break_affine_cipher.c](LAB/06_Break_Affine_Cipher/break_affine_cipher.c) | [Screenshot](LAB/06_Break_Affine_Cipher/break_affine_cipher_screenshot.png) |
-| Assignment | CO1_AT1 | Tasks 01 to 03 (12 Marks) | — | [PDF](PDFs/Assignments/CO1_AT1/CO1_AT1_Tasks_01_to_03.pdf) · [DOCX](DOCX/Assignments/CO1_AT1/CO1_AT1_Tasks_01_to_03.docx) |
-| Assignment | CO1_AT1 | Tasks 04 to 06 (13 Marks) | — | [PDF](PDFs/Assignments/CO1_AT1/CO1_AT1_Tasks_04_to_06.pdf) · [DOCX](DOCX/Assignments/CO1_AT1/CO1_AT1_Tasks_04_to_06.docx) |
-| Assignment | CO1_AT1 | Tasks 07 to 09 (10 Marks) | [run_experiments.py](PDFs/Assignments/CO1_AT1/run_experiments.py) | [PDF](PDFs/Assignments/CO1_AT1/CO1_AT1_Tasks_07_to_09.pdf) · [DOCX](DOCX/Assignments/CO1_AT1/CO1_AT1_Tasks_07_to_09.docx) |
-| Assignment | CO1_AT1 | Tasks 10 to 12 (15 Marks) | — | [PDF](PDFs/Assignments/CO1_AT1/CO1_AT1_Tasks_10_to_12.pdf) · [DOCX](DOCX/Assignments/CO1_AT1/CO1_AT1_Tasks_10_to_12.docx) · [Charts](PDFs/Assignments/CO1_AT1/assets/charts) |
-| Assignment | CO1_AT1 | **Combined** — Tasks 01 to 12 (50 Marks) | [run_experiments.py](PDFs/Assignments/CO1_AT1/run_experiments.py) | [PDF](PDFs/Assignments/CO1_AT1/CO1_AT1.pdf) · [DOCX](DOCX/Assignments/CO1_AT1/CO1_AT1.docx) |
+| Assignment | CO1_AT1 | Tasks 01 to 03 (12 Marks) | — | [CO1_AT1_Tasks_01_to_03.pdf](Assignments/CO1_AT1/CO1_AT1_Tasks_01_to_03.pdf) |
+| Assignment | CO1_AT1 | Tasks 04 to 06 (13 Marks) | — | [CO1_AT1_Tasks_04_to_06.pdf](Assignments/CO1_AT1/CO1_AT1_Tasks_04_to_06.pdf) |
+| Assignment | CO1_AT1 | Tasks 07 to 09 (10 Marks) | [run_experiments.py](Assignments/CO1_AT1/run_experiments.py) | [CO1_AT1_Tasks_07_to_09.pdf](Assignments/CO1_AT1/CO1_AT1_Tasks_07_to_09.pdf) |
+| Assignment | CO1_AT1 | Tasks 10 to 12 (15 Marks) | — | [CO1_AT1_Tasks_10_to_12.pdf](Assignments/CO1_AT1/CO1_AT1_Tasks_10_to_12.pdf) · [Charts](Assignments/CO1_AT1/assets/charts) |
+| Assignment | CO1_AT1 | **Combined** — Tasks 01 to 12 (50 Marks) | [run_experiments.py](Assignments/CO1_AT1/run_experiments.py) | [CO1_AT1.pdf](Assignments/CO1_AT1/CO1_AT1.pdf) |
